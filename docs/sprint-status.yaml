@@ -1,0 +1,65 @@
+# Sprint Status — Managed by Bob (Scrum Master)
+# Maps high-level Epics to Story files to maintain state across agent hand-offs
+
+sprint:
+  name: "Sprint 1 — Todo App MVP"
+  start_date: "2026-03-10"
+  end_date: "2026-03-17"
+  goal: "Deliver a fully functional, tested, containerized Todo application"
+
+epics:
+  - id: EPIC-001
+    title: "Foundation & Infrastructure"
+    status: completed
+    stories:
+      - id: story-001
+        file: "docs/stories/story-001-project-setup.md"
+        title: "Project Setup & Infrastructure"
+        status: completed
+        assignee: "Amelia (Dev)"
+
+  - id: EPIC-002
+    title: "Backend API"
+    status: completed
+    stories:
+      - id: story-002
+        file: "docs/stories/story-002-backend-api.md"
+        title: "Backend CRUD API"
+        status: completed
+        assignee: "Amelia (Dev)"
+
+  - id: EPIC-003
+    title: "Frontend UI"
+    status: completed
+    stories:
+      - id: story-003
+        file: "docs/stories/story-003-frontend-ui.md"
+        title: "React Frontend UI"
+        status: completed
+        assignee: "Amelia (Dev)"
+
+  - id: EPIC-004
+    title: "Quality Assurance"
+    status: completed
+    stories:
+      - id: story-004
+        file: "docs/stories/story-004-e2e-tests.md"
+        title: "E2E Test Suite"
+        status: completed
+        assignee: "Murat (TEA)"
+
+  - id: EPIC-005
+    title: "Deployment"
+    status: completed
+    stories:
+      - id: story-005
+        file: "docs/stories/story-005-docker-deployment.md"
+        title: "Docker Containerization"
+        status: completed
+        assignee: "Amelia (Dev) + Murat (TEA)"
+
+metrics:
+  total_stories: 5
+  completed: 5
+  in_progress: 0
+  blocked: 0
